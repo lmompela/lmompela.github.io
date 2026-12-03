@@ -7,6 +7,16 @@ author_profile: true
 
 {% include base_path %}
 
+<p class="teaching-course-intro">Browse current and past courses. Select a course to view its course page and the information available for that offering.</p>
+
+<div class="teaching-course-list">
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  <article class="teaching-course-card">
+    <p class="teaching-course-card__meta">{{ post.type }} <span aria-hidden="true">&bull;</span> {{ post.date | date: "%Y" }}</p>
+    <h2 class="teaching-course-card__title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {% if post.description %}
+      <p class="teaching-course-card__description">{{ post.description | escape }}</p>
+    {% endif %}
+  </article>
 {% endfor %}
+</div>

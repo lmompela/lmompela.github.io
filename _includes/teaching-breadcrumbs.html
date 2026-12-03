@@ -1,0 +1,14 @@
+<nav aria-label="Breadcrumb" style="margin: 0 0 1.5em; font-size: 0.9em;">
+  <a href="{{ '/' | relative_url }}">Home</a>
+  <span aria-hidden="true"> / </span>
+  <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
+  {% if include.modules %}
+    <span aria-hidden="true"> / </span>
+    <a href="{{ '/teaching/mll210/fall-2026/' | relative_url }}">MLL 210</a>
+    <span aria-hidden="true"> / </span>
+    <span aria-current="page">Weekly modules</span>
+  {% else %}
+    <span aria-hidden="true"> / </span>
+    <span aria-current="page">{{ page.title | escape }}</span>
+  {% endif %}
+</nav>

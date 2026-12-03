@@ -74,6 +74,66 @@
   }
 }
 
+.teaching-course-intro {
+  margin-bottom: 1.5em;
+  font-size: $type-size-5;
+}
+
+.teaching-course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+}
+
+.teaching-course-card {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid #d4e0e8;
+  border-left: 5px solid #718a9f;
+  border-radius: 0.6rem;
+  background: #f2f6f9;
+  transition: box-shadow 160ms ease, transform 160ms ease;
+
+  &:hover,
+  &:focus-within {
+    box-shadow: 0 5px 16px rgba(#263746, 0.12);
+    transform: translateY(-2px);
+  }
+
+  &:focus-within {
+    outline: 3px solid #718a9f;
+    outline-offset: 2px;
+  }
+}
+
+.teaching-course-card__meta {
+  margin: 0 0 0.5rem;
+  color: #536978;
+  font-size: $type-size-7;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.teaching-course-card__title {
+  margin: 0 0 0.75rem;
+  font-size: $type-size-4;
+
+  a {
+    color: #304c62;
+    text-decoration: none;
+
+    &:hover {
+      color: #1d3445;
+      text-decoration: underline;
+    }
+  }
+}
+
+.teaching-course-card__description {
+  margin: 0 0 1rem;
+  color: #394b57;
+}
+
 .archive__item:hover {
   .archive__item-teaser {
     box-shadow: 0 0 10px rgba(#000, 0.25);
