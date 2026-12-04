@@ -7,16 +7,35 @@ author_profile: true
 
 {% include base_path %}
 
+<p>My teaching brings language learning and linguistic inquiry into conversation with the questions that guide my research: how language works, how people learn, and what technologies can and cannot do with language.</p>
+
+<p>In MLL 210, students use foreign language learning as a way to examine artificial intelligence and their own learning processes. They experiment with AI, evaluate its outputs, and reflect on the choices they make. The goal is not simply to use a tool, but to develop the judgment and intellectual ownership needed to use it critically.</p>
+
+{% assign featured_course = site.teaching | where: "permalink", "/teaching/mll210/fall-2026/" | first %}
+{% if featured_course %}
+<a class="feature-card" href="{{ featured_course.url | relative_url }}">
+  <span class="feature-card__content">
+    <span class="feature-card__label">Featured course &middot; Fall 2026</span>
+    <strong>{{ featured_course.title | escape }}</strong>
+    <span>Explore the course description, syllabus, weekly modules, and assignments.</span>
+    <span class="feature-card__action">Explore MLL 210 <span aria-hidden="true">&rarr;</span></span>
+  </span>
+</a>
+{% endif %}
+
+<h2>{% if featured_course %}Other courses{% else %}Courses{% endif %}</h2>
 <p class="teaching-course-intro">Browse current and past courses. Select a course to view its course page and the information available for that offering.</p>
 
 <div class="teaching-course-list">
 {% for post in site.teaching reversed %}
+  {% if post.url != featured_course.url %}
   <article class="teaching-course-card">
     <p class="teaching-course-card__meta">{{ post.type }} <span aria-hidden="true">&bull;</span> {{ post.date | date: "%Y" }}</p>
-    <h2 class="teaching-course-card__title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <h3 class="teaching-course-card__title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
     {% if post.description %}
       <p class="teaching-course-card__description">{{ post.description | escape }}</p>
     {% endif %}
   </article>
+  {% endif %}
 {% endfor %}
 </div>

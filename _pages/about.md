@@ -1,57 +1,50 @@
 ---
 permalink: /
-title: "Ludovic Mompelat - Academic Profile"
+title: "Language technology grounded in linguistics, guided by communities."
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Ludovic Mompelat is an Assistant Professor of French, Creolistics, and Computational Linguistics at the University of Miami. His research focuses on promoting Creole languages within the fields of Natural Language Processing (NLP), Formal Linguistics, and Sociolinguistics. His most recent publications such as "Simple Morphology, Complex Models: A Benchmark Study and Error Analysis of POS Tagging for Martinican Creole" (2025) and "Recommendations for Overcoming Linguistic Barriers in Healthcare: Challenges and Innovations in NLP for Haitian Creole" (2025) are articulated around two complementary axes: first, the development of NLP tools and models tailored to the typological specificities of Creole languages, and second, the application of these computational innovations to socially critical contexts, such as improving healthcare communication and linguistic access for under-served language communities.
+<div class="home-intro">
+  <p>I am an assistant professor of French, Creolistics, and Computational Linguistics at the University of Miami. I study Creole languages and build tools to work with them, bringing linguistics, computation, and the humanities together.</p>
+  <p>Much of today's language technology is built around languages with abundant digital data. Creole languages reveal the limits of that approach: variation, language contact, and grammatical structures that do not fit a model's expectations are not simply noise to be filtered out. They are part of how language works.</p>
+  <p>My research brings together linguistics, computational methods, and the humanities to develop language technologies that embrace linguistic diversity, center human expertise, and respond to the needs of language communities.</p>
+</div>
 
-## Research Interests
+<a class="feature-card" href="https://creoleum.com">
+  <img src="{{ '/images/creoleum-logo.png' | relative_url }}" alt="">
+  <span class="feature-card__content">
+    <span class="feature-card__label">Explore the project</span>
+    <strong>CREOLEUM &middot; Creole Hub</strong>
+    <span>Explore Creole language resources and tools.</span>
+    <span class="feature-card__action">Visit creoleum.com <span aria-hidden="true">&rarr;</span></span>
+  </span>
+</a>
 
-Natural Language Processing for under-represented languages (with a focus on Creole languages); corpus linguistics; syntactic and morphological theory; sociolinguistics; language contact; machine translation; quantum-inspired NLP; digital humanities platforms for Creole revitalization.
-
-## Contact
-
-**Office:** Merrick 212.11  
-**Email:** [lvm861@miami.edu](mailto:lvm861@miami.edu)  
-**Phone:** 305-284-7241  
-**UMiami Profile:** [people.miami.edu/profile/c45e711863bfbe6f85b4da913e9274ec](https://people.miami.edu/profile/c45e711863bfbe6f85b4da913e9274ec) 
-
----
-
-## Past Research Highlights
-
-### Computational Tools for Creole Languages
-I have built some of the first NLP resources for Martinican and Haitian Creole, including part‑of‑speech taggers, dependency parsers, and language identification systems. These projects involved creating annotated corpora from the ground up and designing models capable of handling the high rates of polyfunctionality, code‑switching, and syntactic ambiguity characteristic of Creole languages.  
-This foundational work now supports downstream applications such as translation, linguistic analysis, educational tools, and corpus exploration.
-
-### Linguistically Informed NLP
-A central theme of my research is demonstrating how linguistic theory can guide model design, especially in low‑resource contexts. My work shows that:
-- linguistic insight often outperforms brute‑force data scaling,
-- typological affinities among Creole languages can support efficient cross‑lingual transfer,
-- systematic error analysis enables targeted, high‑impact annotation strategies.
-
-This approach reintroduces linguistic structure into NLP workflows, offering paths forward for both low‑resource languages and meaning‑heavy tasks where large models struggle.
-
-### NLP for Healthcare Communication
-I have developed methodology and annotation frameworks for improving Haitian Creole translations in medical contexts. This work addresses semantic accuracy, cultural appropriateness, register, and patient safety, using evaluation criteria adapted from clinical risk frameworks.  
-The goal is not to replace human interpreters, but to design tools and guidelines that make healthcare communication more accessible, safe, and culturally aligned for Haitian Creole speakers.
-
----
-
-## Rationale & Research Vision
-
-My work is guided by the idea that **languages are under‑represented, not under‑resourced**, and that equitable NLP requires more than scaling data: it requires structural understanding, cultural awareness, and participatory design.
-
-French‑lexified Creoles reveal the limits of current NLP paradigms and offer a site for methodological innovation. By combining linguistics, computation, and community collaboration, my research aims to:
-- create sustainable tools for Creole languages,
-- promote linguistic equity in technological spaces,
-- rethink how NLP engages with meaning, structure, and context,
-- design technologies that reflect the lived realities of their speakers.
-
-This perspective links all aspects of my work—from theoretical modeling and corpus creation to healthcare communication, digital humanities, and long‑term infrastructure building.
-
-``
+<section class="home-paths" aria-labelledby="home-paths-title">
+  <h2 id="home-paths-title">Explore the work</h2>
+  <div class="home-paths__grid">
+    <a class="home-path" href="{{ '/research/creole-linguistics/' | relative_url }}">
+      <h3>Creole languages &amp; linguistics</h3>
+      <p>Grammar, variation, and contact in Martinican and Haitian Creole.</p>
+      <span>Explore linguistics <span aria-hidden="true">&rarr;</span></span>
+    </a>
+    <a class="home-path" href="{{ '/research/language-technology/' | relative_url }}">
+      <h3>Language technology &amp; CREOLEUM</h3>
+      <p>Corpora, tools, and a closer look at what models can and cannot do.</p>
+      <span>Explore technology <span aria-hidden="true">&rarr;</span></span>
+    </a>
+    <a class="home-path" href="{{ '/research/healthcare/' | relative_url }}">
+      <h3>Language &amp; healthcare</h3>
+      <p>Haitian Creole, translation, and the stakes of communication in medical settings.</p>
+      <span>Explore healthcare research <span aria-hidden="true">&rarr;</span></span>
+    </a>
+    <a class="home-path" href="{{ '/teaching/' | relative_url }}">
+      <h3>Teaching &amp; AI literacy</h3>
+      <p>Language learning, linguistic inquiry, and critical engagement with AI.</p>
+      <span>Explore teaching <span aria-hidden="true">&rarr;</span></span>
+    </a>
+  </div>
+</section>
